@@ -1,1 +1,43 @@
+# 1.1 Cinemática del Movimiento Armónico Simple (M.A.S.)
 
+## Ecuación de posición
+
+x = A * sen(w * t + alfa)
+
+Donde:
+
+* x = posición
+* A = amplitud
+* w = frecuencia angular
+* t = tiempo
+* alfa = fase inicial
+
+## Periodo
+
+T = 2 * pi / w
+
+## Frecuencia
+
+f = 1 / T
+
+## Relación entre frecuencia angular y frecuencia
+
+w = 2 * pi * f
+
+También:
+
+f = w / (2 * pi)
+
+## Relación entre periodo y frecuencia
+
+T = 1 / f
+
+## Unidades
+
+* Amplitud (A): metros (m)
+* Posición (x): metros (m)
+* Tiempo (t): segundos (s)
+* Periodo (T): segundos (s)
+* Frecuencia (f): Hertz (Hz)
+* Frecuencia angular (w): rad/s
+* Fase inicial (alfa): rad
