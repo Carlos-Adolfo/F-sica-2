@@ -1,0 +1,23 @@
+Tema 1 Matrices
+Una matriz es un conjunto de elementos, en su mayoría serán numeros, cada elemento tiene su propia posicion que se denota como a sub i,j donde
+i = filas
+j = columnas
+muy parecidos a x,y. Pueden tener diferentes formas y con eso, tipos
+Tipos de formula
+Las principales son estas:
+Algo antes de leer, es necesario saber que una diagonal principal, significa a la diagonal que comienza desde el primer elemento que aparece arriba hasta el ultimo de abajo, claro para esto la matriz debe ser cuadrada
+Cuadrada: son las matrices que tienen el mismo orden, o sea tamaño
+Nula: son aquellas matrices donde no hay ningun numero diferente de 0
+Identidad: son aquellas que estan formado por ceros excepto la diagonal principal que esta formada por unos
+Triangular superior: Solamente tiene ceros DEBAJO de la diagonal
+Triangular inferior: Solamente tiene ceros ARRIBA de la diagonal
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+OPERACIONES CON MATRICES
+Sumas y restas: deben ser matrices con el mismo orden, los elementos se suman con los de su respectiva posicion, o se restan, depende del caso
+Multiplicacion escalar: kA, por ejemplo aquí se deberán multiplicar todos los elementos por dicho escalar, que sería k
+Multiplicacion de matrices: Esto es importante, las multiplicaciones de matrices son A * B, para que esta sea valida debe cumplir con
+j de A debe ser igual a i de B, o sea y1 = x2    y para saber el tamaño de la nueva matriz es así x1,y2
+si no se cumple la condicion de y1 = y2 entonces no se pueden multiplicar entre esa matriz
+Transpuesta: Significa volcar la matriz, o sea cambiar el lugar al contrario a las posiciones de los elementos, nada más
+Potencia: Estas solo las pueden llevar las matrices cuadradas, se trata de A * A, una multiplicacion de matrices
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
