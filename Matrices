@@ -11,13 +11,42 @@ Nula: son aquellas matrices donde no hay ningun numero diferente de 0
 Identidad: son aquellas que estan formado por ceros excepto la diagonal principal que esta formada por unos
 Triangular superior: Solamente tiene ceros DEBAJO de la diagonal
 Triangular inferior: Solamente tiene ceros ARRIBA de la diagonal
+Matriz escalar: Son matrices de identidad, solamente que multiplicadas por un escalar,  kI = matriz escalar
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 OPERACIONES CON MATRICES
 Sumas y restas: deben ser matrices con el mismo orden, los elementos se suman con los de su respectiva posicion, o se restan, depende del caso
+
 Multiplicacion escalar: kA, por ejemplo aquí se deberán multiplicar todos los elementos por dicho escalar, que sería k
+
 Multiplicacion de matrices: Esto es importante, las multiplicaciones de matrices son A * B, para que esta sea valida debe cumplir con
 j de A debe ser igual a i de B, o sea y1 = x2    y para saber el tamaño de la nueva matriz es así x1,y2
 si no se cumple la condicion de y1 = y2 entonces no se pueden multiplicar entre esa matriz
+
 Transpuesta: Significa volcar la matriz, o sea cambiar el lugar al contrario a las posiciones de los elementos, nada más
+
 Potencia: Estas solo las pueden llevar las matrices cuadradas, se trata de A * A, una multiplicacion de matrices
 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Tema 2 Operaciones elementales por filas
+Existen solo 3 operaciones elementales las cuales son modificaciones que se le pueden hacer a la matriz siguiendo ciertas reglas, las cuales serían las operaciones
+
+Intercambio de filas: como dice el nombre, trata sobre intercambiar 2 filas
+F1 <-> F2   o F2 <-> F4
+
+Multiplicacion por fila: Consiste en unicamente multiplicar una fila por un escalar, el escalar si o si debe ser distinto de 0
+F1 -> kF1      k <> 0
+
+Suma de un múltiplo de una fila a otra: Multiplica una fila por un escalar y sumala a otra, con esa multiplicacion tambien se puede usar fracciones como 1/4 para sacar los elementos queridos
+F1-> F1 + k(F2)      k <> 0     y k si puede ser negativo, por si acaso
+
+Matrices equivalentes: Son aquellas matrices tales que A ~ B, o sea que digamos, tenemos dos matrices en la que decimos que son equivalentes, para comprobarlo tenemos
+que agarrar A o B pero solo 1, usando operaciones elementales volverla igual a la otra matriz, si se logra entonces si podemos llamarlas equivalentes, no hay limites de operaciones elementales
+
+
+
+
+
+
+
+
+
+
