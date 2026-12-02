@@ -42,10 +42,20 @@ Matrices equivalentes: Son aquellas matrices tales que A ~ B, o sea que digamos,
 que agarrar A o B pero solo 1, usando operaciones elementales volverla igual a la otra matriz, si se logra entonces si podemos llamarlas equivalentes, no hay limites de operaciones elementales
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 Tema 3 Matrices escalonadas
+Las matrices escalonadas es un tipo de estructura de una matriz, estas pueden ser ya escalonadas o transformarse con operaciones elementales
+todas las matrices pueden llegar a ser escalonadas y su resultado puede variar, pero la escalonada reducida tiene solo un resultado
 
+CONDICIONES DE MATRIZ ESCALONADA
+- No debe tener filas nulas, excepto la ultima fila, esa si puede serlo, las demás no
+- El primer elemento distinto de 0 debe estar más a la derecha de la fila anterior
+- Debajo de cada pivote deben existir unicamente ceros
 
+Pivotes: Son los primeros elementos de cada fila distintos a cero
+dato: aquellas columnas que llevan el pivote se les llama columnas pivote, las demás se llaman columnas libre, tambien el rango de una matriz se encuentra con la cantidad
+de filas no nulas o tambien con la cantidad de pivotes
 
-
-
+CONDICIONES DE MATRIZ ESCALONADA REDUCIDA
+- Todas las anteriores
+- Todos los pivotes deben ser el numero uno y cada columna pivote debe estar formada por el pivote y ceros
 
 
